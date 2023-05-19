@@ -14,7 +14,7 @@ SmT は smalruby を元に作成したマイコン向けのビジュアルプロ
 
 + [[SmTのインストール|SmT_setup]]
 + [[GUI 側の設定|SmT-gui-extensions]]
-+ [[拡張ブロックの作成|SmT-vm-extensions]]
++ [[VM 側の設定|SmT-vm-extensions]]
 + [[日本語化|SmT-vm-i18n]]
 
 次にブロックに対応する mruby/c コードを作成する．
