@@ -74,6 +74,8 @@ export default function (Generator) {
 
 ## インデックスファイルの修正
 
+
+smt-gui/src/lib/ruby-generator/index.js
 ```
 //略
 import SampleBlocks from "./sample.js";
