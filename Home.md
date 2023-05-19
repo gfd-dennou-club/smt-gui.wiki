@@ -15,6 +15,15 @@ SmT は smalruby を元に作成したマイコン向けのビジュアルプロ
 + [[SmTのインストール|SmT_setup]]
 + [[GUI 側の設定|SmT-gui-extensions]]
 + [[VM 側の設定|SmT-vm-extensions]]
+
+ここまで行った段階で，ターミナル上で smt-gui  npm start コマンドを実行し，http://localhost:8601 に接続し，問題のないことを確認する．
+
+```
+$ cd smt-gui
+$ npm start
+``` 
+
+
 + [[日本語化|SmT-vm-i18n]]
 
 次にブロックに対応する mruby/c コードを作成する．
