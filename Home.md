@@ -29,7 +29,6 @@ $ npm link scratch-vm
 
 SmT の実行
 ```
-$ cd smt-gui
 $ npm start
 ``` 
 ローカルで実行している場合は，ブラウザで http://localhost:8601 にアクセスする．
