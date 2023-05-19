@@ -217,3 +217,42 @@ class Sample {
 
 module.exports = Sample
 ```
+
+### 解説
+
+blockIconURIには、ブロックの横の画像、menuIconURIには、ブロックカテゴリでの画像が、base64エンコードされたdata urlの形で格納される。実装などはclass Scratch3NewBlocksの中にある。
+
+getInfo ()での引数は以下のとおり:
+
++ id: [GUI側の設定](https://ja.scratch-wiki.info/wiki/Scratch_3.0%E3%81%AE%E6%8B%A1%E5%BC%B5%E6%A9%9F%E8%83%BD%E3%82%92%E4%BD%9C%E3%81%A3%E3%81%A6%E3%81%BF%E3%82%88%E3%81%86/GUI%E5%81%B4%E3%81%AE%E8%A8%AD%E5%AE%9A)で指定したextensionId。
++ name: 拡張機能の名前。
++ blocks: ブロックの配列。入れた順に表示される。
+  + opcode: 保存時にJSONに書き込まれるオペコード。既存のものとかぶらないように注意が必要。
+  + blockType: ブロックの種類。
+    + BlockType.BOOLEAN([真偽ブロック](https://ja.scratch-wiki.info/wiki/%E7%9C%9F%E5%81%BD%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF))
+    + BlockType.COMMAND([スタックブロック](https://ja.scratch-wiki.info/wiki/%E3%82%B9%E3%82%BF%E3%83%83%E3%82%AF%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF))
+    + BlockType.HAT([ハットブロック](https://ja.scratch-wiki.info/wiki/%E3%83%8F%E3%83%83%E3%83%88%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF))
+    + BlockType.LOOP([C型ブロック](https://ja.scratch-wiki.info/wiki/C%E5%9E%8B%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF))
+    + BlockType.REPORTER([値ブロック](https://ja.scratch-wiki.info/wiki/%E5%80%A4%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF))
+  + text: ブロックの名前。[と]の間に英数字を入れると引数になる。
+  + arguments: 引数。
+    + キー(ここでの例:TEXT)は、[ と ]に入れた文字列。
+    + type: 引数の種類。
+      + ArgumentType.BOOLEAN(真偽ブロック)
+      + ArgumentType.NUMBER(数値入力)
+      + ArgumentType.STRING(文字列入力)
+    + defaultValue: 初期値。
+  + menus: メニュー
+
+## VM 拡張機能の有効化
+
+```shell
+$ vi scratch-vm/src/extension-support/extension-manager.js
+
+      以下を修正・追加
+      smalrubotS1: () => require('../extensions/scratch3_smalrubot_s1'),    //末尾にカンマ必要
+      sample: () => require('../extensions/sample')
+```
+
+
+ 
