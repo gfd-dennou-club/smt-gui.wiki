@@ -5,9 +5,29 @@ Welcome to the smt-gui and smt-vm wiki!
 SmT は smalruby を元に作成したマイコン向けのビジュアルプログラミングツールです． 
 セットアップのためには [[smt-gui|https://github.com/gfd-dennou-club/smt-gui/]] と [[smt-vm|https://github.com/gfd-dennou-club/smt-vm]] の 2 つが必要です．
 
-+ [[SmTのインストール|SmT_setup]]
+作業ディレクトリの作成
+```
+$ mkdir SmT
+$ cd SmT
+```
 
-+ SmT の実行
+ソースの取得. ただし，smt-vm は scratch-vm にリネームする必要がある．
+```
+$ git clone https://github.com/gfd-dennou-club/smt-gui.git
+$ git clone https://github.com/gfd-dennou-club/smt-vm.git scratch-vm
+```
+コンパイルと scratch-vm の置き換え
+```
+$ cd ~/SmT/scratch-vm
+$ npm install
+$ sudo npm link
+
+$ cd ~/SmT/smt-gui
+$ npm install
+$ npm link scratch-vm
+```
+
+SmT の実行
 ```
 $ cd smt-gui
 $ npm start
