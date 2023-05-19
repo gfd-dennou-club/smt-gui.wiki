@@ -11,7 +11,7 @@ $ mkdir sample
 
 適当な画像をコピーしておく．サイズが 600x372，80x80 であることに注意されたい．
 
-```
+```shell
 $ convert -geometry  600x372 kanirobo.png   sample/sample.png
 $ convert -geometry  80x80   kanirobo.png   sample/sample-small.png
 ```
@@ -20,7 +20,7 @@ $ convert -geometry  80x80   kanirobo.png   sample/sample-small.png
 
 smt-gui/src/lib/libraries/extensions/index.jsx を以下のように編集する．
 
-```
+```JavaScript
 //略
 //59行目付近
 import sampleIconURL from './sample/sample.png';
