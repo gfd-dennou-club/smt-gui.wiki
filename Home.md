@@ -36,4 +36,4 @@ $ npm start
 
 ブロックに対応する mruby/c コードを作成する．
 
-+ [[ruby-generator|SmT-gui-rubygen]]
++ [[block > Ruby|SmT-gui-rubygen]]
