@@ -10,6 +10,9 @@
 
 + smt-gui/src/lib/make-toolbox-xml.js
 
+## 使わない ruby-generator の削除
++ smt-gui/src/lib/ruby-generator/index.js
+
 ## デフォルトのステージ (master, slave)
 
 + smt-gui/src/lib/default-project/index.js  (図の登録)
