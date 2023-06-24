@@ -58,3 +58,10 @@ $ npm start
 ブロックに対応する mruby/c コードを作成する．
 
 + [[block > Ruby|SmT-gui-rubygen]]
+
+
+### Ruby からブロックからへの変換
+
+mruby/c コードからブロックを作成する．
+
++ [[Ruby > block |SmT-gui-blockgen]]
