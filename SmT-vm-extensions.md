@@ -21,7 +21,7 @@ $ mkdir scratch-vm/src/extensions/sample
 $ emacs -nw src/extensions/sample/index.js      (index.js の作成; エディタは emacs でも vi でも何でも良い)
 ```
 
-index.ja は以下のように作成する．なお，図の部分はこれは，
+index.js は以下のように作成する．なお，図の部分はこれは，
 
 ```JavaScript
 const ArgumentType = require('../../extension-support/argument-type');
