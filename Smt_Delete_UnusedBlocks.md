@@ -9,7 +9,7 @@
 ## 使わないカテゴリ・ブロックの削除
 
 + smt-gui/src/lib/make-toolbox-xml.js
-  + motion, looks, sound, event, sensing
+  + motion, looks, sound, event, sensing, color
   + operators の中の random
 
 ## 使わない ruby-generator の削除
