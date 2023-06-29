@@ -27,7 +27,7 @@ $ git clone https://github.com/gfd-dennou-club/smt-vm.git scratch-vm
 ```
 $ cd ~/SmT/scratch-vm
 $ npm install
-$ sudo npm link
+$ npm link    (エラーが出た場合は  $ sudo npm link する)
 
 $ cd ~/SmT/smt-gui
 $ npm install
