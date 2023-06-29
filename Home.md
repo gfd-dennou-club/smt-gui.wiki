@@ -5,7 +5,7 @@ Welcome to the smt-gui and smt-vm wiki!
 SmT は smalruby を元に作成したマイコン向けのビジュアルプログラミングツールです． 
 セットアップのためには [[smt-gui|https://github.com/gfd-dennou-club/smt-gui/]] と [[smt-vm|https://github.com/gfd-dennou-club/smt-vm]] の 2 つが必要です．
 
-node.js のインストール
+node.js のインストール (Debian, Ubuntu の場合)
 ```shell
 $ sudo -s 
 # curl -fsSL https://deb.nodesource.com/setup_lts.x | bash -
