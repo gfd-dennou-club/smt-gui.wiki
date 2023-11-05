@@ -73,3 +73,7 @@ $ npm start
 mruby/c コードからブロックを作成する．
 
 + [[Ruby > block |SmT-gui-blockgen]]
+
+## その他
++ [[メニューの調整|Smt_Menu]]
++ [[使わない拡張機能の削除|Smt_Delete_UnusedBlocks]]
