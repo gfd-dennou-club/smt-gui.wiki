@@ -18,9 +18,3 @@
 ## 使わない code-generator の削除
 + smt-gui/src/lib/ruby-to-blocks-converter/index.js
 
-
-## デフォルトのステージ (master, slave)
-
-+ smt-gui/src/lib/default-project/index.js  (図の登録)
-+ smt-gui/src/lib/default-project/project-data.js
-
