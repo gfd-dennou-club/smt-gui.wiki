@@ -3,7 +3,7 @@
 ## 使わない拡張機能を削除
 
 + scratch-vm/src/extension-support/extension-manager.js
-+ smt-gui/src/lib/ruby-generator/index.js
++ smt-gui/src/lib/libraries/extensions/index.jsx
 + smt-gui/src/lib/ruby-generator/index.js
 
 ## 使わないカテゴリ・ブロックの削除
