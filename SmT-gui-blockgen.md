@@ -1,7 +1,5 @@
-## ああ
+## 作成中.... 
 
-smt-gui/src/lib/ruby-to-blocks-converter/index.js
+以下のテキストは最新の Scratch に対応しているか十分チェックできていない．注意．
 
-```
-import  Sample2BlocksConverter
-```
+[B__SmT- (1).pdf](https://github.com/gfd-dennou-club/smt-gui/files/13313945/B__SmT-.1.pdf)
