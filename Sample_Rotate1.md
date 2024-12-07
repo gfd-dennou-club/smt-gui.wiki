@@ -1,5 +1,4 @@
-# 目的地で，その場で回転
-
+# 金星エリアで直ちに回転
 
 https://github.com/user-attachments/assets/29e79b68-cae1-4953-863d-513e28c0b382
 
