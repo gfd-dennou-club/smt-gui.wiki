@@ -5,6 +5,7 @@ SmT は smalruby をベースとしたマイコン向けのビジュアルプロ
 # SmT の使い方
 
 ## 「かにロボ 1」ブロック
+![image](https://github.com/user-attachments/assets/267e6fbf-b823-4756-a36b-4fffc0aa1d4d)
 
 ### レクチャー動画付きのサンプル
 
