@@ -6,11 +6,21 @@ SmT は smalruby を元に作成したマイコン向けのビジュアルプロ
 
 ## 簡単ブロック
 
+### レクチャー動画付きのサンプル
+
 * 練習 1: [[モーターを動かす|Sample_Motor]]
 * 練習 2: [[サーボモータを動かす|Sample_Servo]]
 * 練習 3: [[ライトセンサの値の確認|Sample_LightSensor]]
 * [[ライントレース(1)|Sample_LineTrace1]]
+
+### サンプルコード
+
+* [[両手が白になるまでライントレース|Sample_LineTrace2]]
+
 * [[回転|Sample_Rotate1]]
+
+
+
 
 # SmT の開発
 
