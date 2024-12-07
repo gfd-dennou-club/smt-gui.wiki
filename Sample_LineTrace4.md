@@ -1,8 +1,8 @@
-# 金星エリアの縁に沿って進む (転回 + 反時計回り)
+# 金星エリアの縁に沿って進み (反時計回り)，コースに戻る
 
-エリアの外側にあるライトセンサ 1 台でライントレースする．この例ではロボットを進める距離を繰り返しの回数で制御している．
+エリアの外側にあるライトセンサ 1 台でライントレースする．
 
+https://github.com/user-attachments/assets/664b8270-207d-48d4-a691-74a8c9f2ce9b
 
-https://github.com/user-attachments/assets/cc9c4086-f21f-4b81-a6b5-bf05b4d0bd37
+![image](https://github.com/user-attachments/assets/a6d6986d-2f3c-4de7-8858-cacca04173b0)
 
-![image](https://github.com/user-attachments/assets/40309e77-d040-4171-8b48-70079c159c80)
