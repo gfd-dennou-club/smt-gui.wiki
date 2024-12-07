@@ -1,6 +1,6 @@
 Welcome to the smt-gui and smt-vm wiki!
 
-SmT は smalruby を元に作成したマイコン向けのビジュアルプログラミングツールです． 
+SmT は smalruby をベースとしたマイコン向けのビジュアルプログラミングツールです． 
 
 # SmT の使い方
 
