@@ -24,8 +24,6 @@ SmT は smalruby を元に作成したマイコン向けのビジュアルプロ
 ## 「かにロボ 2」ブロック
 
 * 練習 1: [[モーターを動かす|Sample2_Motor]]
-* 練習 2: [[サーボモータを動かす|Sample2_Servo]]
-* 練習 3: [[ライトセンサの値の確認|Sample2_LightSensor]]
 * [[ライントレース(1)|Sample2_LineTrace1]]
 
 
