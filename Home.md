@@ -11,7 +11,7 @@ SmT は smalruby をベースとしたマイコン向けのビジュアルプロ
 * 練習 1: [[モーターを動かす|Sample_Motor]]
 * 練習 2: [[サーボモータを動かす|Sample_Servo]]
 * 練習 3: [[ライトセンサの値の確認|Sample_LightSensor]]
-* [[ライントレース(1)|Sample_LineTrace1]]
+* [[ライントレースの例|Sample_LineTrace1]]
 
 ### サンプルコード
 
@@ -24,7 +24,7 @@ SmT は smalruby をベースとしたマイコン向けのビジュアルプロ
 ## 「かにロボ 2」ブロック
 
 * 練習 1: [[モーターを動かす|Sample2_Motor]]
-* [[ライントレース(1)|Sample2_LineTrace1]]
+* [[ライントレースの例|Sample2_LineTrace1]]
 
 
 # SmT の開発
