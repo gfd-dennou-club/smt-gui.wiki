@@ -23,6 +23,7 @@ SmT は smalruby をベースとしたマイコン向けのビジュアルプロ
 * [[金星エリアを直進し，エリアの縁で展開し，エリアの縁に沿って進む|Sample_LineTrace5]] 
 
 ## 「かにロボ 2」ブロック
+![image](https://github.com/user-attachments/assets/03fbe863-4f8c-4d1b-ac66-91408aedb1be)
 
 * 練習 1: [[モーターを動かす|Sample2_Motor]]
 * [[ライントレースの例|Sample2_LineTrace1]]
