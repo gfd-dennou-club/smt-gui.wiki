@@ -27,8 +27,6 @@ SmT は smalruby を元に作成したマイコン向けのビジュアルプロ
 * [[ライントレース(1)|Sample2_LineTrace1]]
 
 
-## Ruby コード
-
 # SmT の開発
 
 SmT の開発者向け資料は [[こちら|SmT-developer]]．
