@@ -14,7 +14,7 @@ SmT は smalruby をベースとしたマイコン向けのビジュアルプロ
 * 練習 3: [[ライトセンサの値の確認|Sample_LightSensor]]
 * [[ライントレースの例|Sample_LineTrace1]]
 
-### サンプルコード
+### サンプルブロック
 
 * [[金星エリアまでライントレース|Sample_LineTrace2]]
 * [[金星エリアで直ちに回転|Sample_Rotate1]] 
