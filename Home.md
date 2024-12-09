@@ -29,6 +29,9 @@ SmT は smalruby をベースとしたマイコン向けのビジュアルプロ
 * 練習 1: [[モーターを動かす|Sample2_Motor]]
 * [[ライントレースの例|Sample2_LineTrace1]]
 
+## Ruby を直接書く
+
+* [[モーター，サーボ，ライトセンサの利用法|https://github.com/gfd-dennou-club/mrubyc-esp32/wiki/Sample_kanirobo]]
 
 # SmT の開発
 
