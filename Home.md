@@ -19,11 +19,11 @@ SmT は smalruby をベースとしたマイコン向けのビジュアルプロ
 
 * [[金星エリアまでライントレース|Sample_LineTrace2]]
 * [[金星に到着したら 2 秒進んでプローブをリリース|Sample_probe]]
-
 * [[金星エリアで直ちに回転|Sample_Rotate1]] 
 * [[金星エリアの縁に沿って進む (時計回り)|Sample_LineTrace3]] 
 * [[金星エリアの縁に沿って進み (反時計回り)，コースに戻る|Sample_LineTrace4]] 
-* [[金星エリアを直進し，エリアの縁で展開し，エリアの縁に沿って進む|Sample_LineTrace5]] 
+* [[金星エリアを直進し，エリアの縁で展開し，エリアの縁に沿って進む (時計回り)|Sample_LineTrace5]] 
+* [[金星エリアを直進し，エリアの縁で展開し，エリアの縁に沿って進む (反時計回り)|Sample_LineTrace6]] 
 
 ## 「かにロボ 2」ブロック
 ![image](https://github.com/user-attachments/assets/03fbe863-4f8c-4d1b-ac66-91408aedb1be)
