@@ -18,6 +18,8 @@ SmT は smalruby をベースとしたマイコン向けのビジュアルプロ
 ### サンプルブロック
 
 * [[金星エリアまでライントレース|Sample_LineTrace2]]
+* [[金星に到着したら 2 秒進んでプローブをリリース|Sample_probe]]
+
 * [[金星エリアで直ちに回転|Sample_Rotate1]] 
 * [[金星エリアの縁に沿って進む (時計回り)|Sample_LineTrace3]] 
 * [[金星エリアの縁に沿って進み (反時計回り)，コースに戻る|Sample_LineTrace4]] 
