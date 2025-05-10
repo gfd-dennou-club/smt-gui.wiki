@@ -8,4 +8,4 @@ https://github.com/user-attachments/assets/664b8270-207d-48d4-a691-74a8c9f2ce9b
 ![image](https://github.com/user-attachments/assets/6bac70cf-dcc1-4e8f-a8f9-9a2c32a328fd)
 
 ## 青いライトセンサー（Grove社赤外線反射センサー）の場合
-![image](https://github.com/user-attachments/assets/799ea2e7-922f-4d48-9fba-ca2991babe98)
+![image](https://github.com/user-attachments/assets/6bedc402-71f0-49a8-bfa5-a1f74ef15cac)
