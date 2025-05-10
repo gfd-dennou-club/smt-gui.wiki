@@ -7,4 +7,5 @@ https://github.com/user-attachments/assets/ad682157-5ad7-4b30-bb7f-1914d74816cd
 ## 赤いライトセンサー（松江高専作成）の場合
 ![image](https://github.com/user-attachments/assets/e36f4eb1-666b-46ad-bac7-9b22a151b754)
 ## 青いライトセンサー（Grove社赤外線反射センサー）の場合
-![image](https://github.com/user-attachments/assets/3d80b9e1-7ea0-4198-bcf9-6ceb7e1c2ce6)
+
+![image](https://github.com/user-attachments/assets/1cfee389-6a0e-47cd-aaf3-b027d35275e5)
