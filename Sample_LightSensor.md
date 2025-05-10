@@ -10,9 +10,10 @@
 [![image](https://github.com/user-attachments/assets/4cf18cda-d77f-4f49-9067-61cdcacd3c2c)](https://www.youtube.com/watch?v=CZPXYb332XE)
 
 ## ライトセンサーの仕様
+ライトセンサーによって、取得できる値が異なります
 ### 赤いライトセンサー（松江高専作成）の場合
 * 黒：`0`付近の値
-* 白：`200～1000`（個体差あり）
+* 白：おおよそ`200`より大きい値（個体差あり）
 
 ### 青いライトセンサー（Grove社赤外線反射センサー）の場合
 * 黒：`1`
