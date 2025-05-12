@@ -16,5 +16,15 @@
 * 白：おおよそ`200`より大きい値（個体差あり）
 
 ### 青いライトセンサー（Grove社赤外線反射センサー）の場合
+
 * 黒：`1`
 * 白：`0`
+
+このライトセンサーは白を検知した時にLEDが点灯します
+
+![lightsensor](https://github.com/user-attachments/assets/d064c8a7-b103-422c-a92a-1a7c1ee97286)
+
+ライトセンサーの感度が悪い場合は、ライトセンサー側で調節が可能です
+図の赤丸で示すネジをドライバーで緩めたり締めたりすることで調整してください
+
+![画像1](https://github.com/user-attachments/assets/d51199a5-abf5-4069-9bba-ed7fc89a2c45)
