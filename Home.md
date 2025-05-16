@@ -4,6 +4,10 @@ SmT は smalruby をベースとしたマイコン向けのビジュアルプロ
 
 # SmT の使い方
 
+* 「かにロボ 1」ブロックを使ったプログラム例は [[こちら|SmT-user-kanirobo1]]．
+* 「かにロボ 2」ブロックを使ったプログラム例は [[こちら|SmT-user-kanirobo2]]．
+* Ruby を使ったプログラム作成方法は [[こちら|https://github.com/gfd-dennou-club/mrubyc-esp32/wiki/Sample_kanirobo]]．
+
 ## 「かにロボ 1」ブロック
 ![image](https://github.com/user-attachments/assets/267e6fbf-b823-4756-a36b-4fffc0aa1d4d)
 
