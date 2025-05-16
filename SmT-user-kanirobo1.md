@@ -9,7 +9,12 @@
 * 練習 3: [[ライトセンサの値の確認|Sample_LightSensor]]
 * 実践: [[ライントレース (片道)|Sample_LineTrace1]]
 
-## サンプルブロック
+## 動作例
+
+### 金星エリアまでライントレース
+両手が白になるまでライントレース
+https://github.com/user-attachments/assets/b15ce49a-2d2b-4e9b-98e8-d648fb137f4c
+
 
 * [[金星エリアまでライントレース|Sample_LineTrace2]]
 * [[金星に到着したら 2 秒進んでプローブをリリース|Sample_probe]]
