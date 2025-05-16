@@ -16,15 +16,49 @@
 
 https://github.com/user-attachments/assets/b15ce49a-2d2b-4e9b-98e8-d648fb137f4c
 
+### 金星に到着したら 2 秒進んでプローブをリリース
+金星に到着したら2秒前進してプローブをリリース
 
-* [[金星エリアまでライントレース|Sample_LineTrace2]]
-* [[金星に到着したら 2 秒進んでプローブをリリース|Sample_probe]]
-* [[金星エリアで直ちに回転 (カラーセンサで判断)|Sample_Rotate1]] 
-* [[金星エリアで直ちに回転して戻る (回転秒数指定)|Sample_Rotate2]] 
-* [[金星エリアの縁に沿って進む (時計回り)|Sample_LineTrace3]] 
-* [[金星エリアの縁に沿って進み (反時計回り)，コースに戻る|Sample_LineTrace4]] 
-* [[金星エリアを直進し，エリアの縁で展開し，エリアの縁に沿って進む (反時計回り)|Sample_LineTrace5]] 
-* [[金星エリアを直進し，エリアの縁で展開し，エリアの縁に沿って進む (時計回り)|Sample_LineTrace6]] 
+https://github.com/user-attachments/assets/2f8bb372-76fb-4f89-8714-27f1744e3b77
+
+
+### 金星エリアで直ちに回転 (カラーセンサで判断)
+金星エリアで直ちに転回
+
+https://github.com/user-attachments/assets/29e79b68-cae1-4953-863d-513e28c0b382
+
+
+### 金星エリアで直ちに回転して戻る (回転秒数指定)
+金星エリアで直ちに回転して戻る (回転秒数指定)
+
+https://github.com/user-attachments/assets/bb28af09-f067-41e1-9f23-8403cadef65e
+
+
+### 金星エリアの縁に沿って進む (時計回り)
+エリアの外側にあるライトセンサ 1 台でライントレースする．この例ではロボットを進める距離を繰り返しの回数で制御している．
+
+https://github.com/user-attachments/assets/ad682157-5ad7-4b30-bb7f-1914d74816cd
+
+
+
+### 金星エリアの縁に沿って進み (反時計回り)，コースに戻る
+エリアの外側にあるライトセンサ 1 台でライントレースする．
+
+https://github.com/user-attachments/assets/664b8270-207d-48d4-a691-74a8c9f2ce9b
+
+
+
+### 金星エリアを直進し，エリアの縁で展開し，エリアの縁に沿って進む (反時計回り)
+金星エリアを直進し，エリアの縁で展開し，エリアの縁に沿って進む (反時計回り)
+
+https://github.com/user-attachments/assets/bd72d571-41d2-4e44-bcd5-1c5f79872c4e
+
+
+### 金星エリアを直進し，エリアの縁で展開し，エリアの縁に沿って進む (時計回り)
+金星エリアを直進しエリアの縁で展開しエリアの縁に沿って進む (時計回り)
+
+https://github.com/user-attachments/assets/a46f5d63-ad63-4e40-b23f-450eab4dfac5
+
 
 ## 補足
 ### ライトセンサー、サーボモータのポート番号
