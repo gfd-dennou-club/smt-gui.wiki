@@ -8,22 +8,6 @@ SmT は smalruby をベースとしたマイコン向けのビジュアルプロ
 * 「かにロボ 2」ブロックを使ったプログラム例は [[こちら|SmT-user-kanirobo2]]．
 * Ruby を使ったプログラム作成方法は [[こちら|https://github.com/gfd-dennou-club/mrubyc-esp32/wiki/Sample_kanirobo]]．
 
-
-## 「かにロボ 2」ブロック
-![image](https://github.com/user-attachments/assets/03fbe863-4f8c-4d1b-ac66-91408aedb1be)
-
-* 練習 1: [[モーターを動かす|Sample2_Motor]]
-* 練習 2: [[サーボモータを動かす|Sample2_Servo]]
-* [[ライントレースの例|Sample2_LineTrace1]]
-
-## 汎用ブロック
-
-* [[ライントレースの例|Sample3_LineTrace1]]
-
-## Ruby を直接書く
-
-* [[モーター，サーボ，ライトセンサの利用法|https://github.com/gfd-dennou-club/mrubyc-esp32/wiki/Sample_kanirobo]]
-
 # SmT の開発
 
 SmT の開発者向け資料は [[こちら|SmT-developer]]．
