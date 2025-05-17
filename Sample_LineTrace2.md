@@ -6,7 +6,7 @@
 
 ## プログラムの骨格
 
-![image](https://github.com/user-attachments/assets/a1101a49-b41a-44f5-a85e-240dac03be6f)
+![image](https://github.com/user-attachments/assets/ce0d8f33-36c6-439b-9928-592174733c71)
 
 ## 動作例
 
