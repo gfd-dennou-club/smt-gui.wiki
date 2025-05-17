@@ -11,10 +11,7 @@
 ![image](https://github.com/user-attachments/assets/ffe4d83b-d2ee-41ab-8005-4bbb74ec3c33)
 
 ### 注意事項
-
-![image](https://github.com/user-attachments/assets/8fc2e17d-2d48-42ab-9f71-725d461cce88)
-
-
+![image](https://github.com/user-attachments/assets/21fcabdf-0174-4383-81bd-d591baf610ef)
 
 ## 動作例
 
