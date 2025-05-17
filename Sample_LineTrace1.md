@@ -1,4 +1,9 @@
 # ライントレースをしてみよう
+
+## 考え方
+![image](https://github.com/user-attachments/assets/10a44f9c-49cd-42cf-ac47-daafb2c91e2a)
+
+
 ## 赤いライトセンサー（松江高専作成）の場合
 ![image](https://github.com/user-attachments/assets/93722aa9-c1ee-467d-8514-f41b555382cf)
 
