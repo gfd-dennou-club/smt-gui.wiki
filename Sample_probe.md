@@ -7,8 +7,7 @@
 以下のプログラム例では，サーボモーターの角度を 90 度に変えてから元の角度 0 度に戻すまでに 1 秒間の待ち時間を入れている．待ち時間を入れない場合には，一瞬で角度を 0 度 → 90 度 → 0 度に変えようとするので，実際的にはサーボモーターは動きません．
 
 ## プログラムの骨格
-
-![image](https://github.com/user-attachments/assets/ffe4d83b-d2ee-41ab-8005-4bbb74ec3c33)
+![image](https://github.com/user-attachments/assets/61d3e33f-aabf-4748-93fa-4bed90716f31)
 
 ### 注意事項
 ![image](https://github.com/user-attachments/assets/21fcabdf-0174-4383-81bd-d591baf610ef)
