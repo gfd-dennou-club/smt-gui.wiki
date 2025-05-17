@@ -1,7 +1,14 @@
 # 金星エリアまでライントレース
 
+## 考え方
 
-![image](https://github.com/user-attachments/assets/44f49ba9-ce25-4864-bdb7-7d69c4ef1caf)
+![image](https://github.com/user-attachments/assets/0550fb84-0586-4239-ba0b-44ad38f02690)
+
+## プログラムの骨格
+
+![image](https://github.com/user-attachments/assets/a1101a49-b41a-44f5-a85e-240dac03be6f)
+
+## 動作例
 
 https://github.com/user-attachments/assets/b15ce49a-2d2b-4e9b-98e8-d648fb137f4c
 
