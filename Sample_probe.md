@@ -10,6 +10,12 @@
 
 ![image](https://github.com/user-attachments/assets/ffe4d83b-d2ee-41ab-8005-4bbb74ec3c33)
 
+### 注意事項
+
+![image](https://github.com/user-attachments/assets/8fc2e17d-2d48-42ab-9f71-725d461cce88)
+
+
+
 ## 動作例
 
 https://github.com/user-attachments/assets/2f8bb372-76fb-4f89-8714-27f1744e3b77
