@@ -25,6 +25,7 @@
 ![lightsensor](https://github.com/user-attachments/assets/d064c8a7-b103-422c-a92a-1a7c1ee97286)
 
 ライトセンサーの感度が悪い場合は、ライトセンサー側で調節が可能です
-図の赤丸で示すネジをドライバーで緩めたり締めたりすることで調整してください
+図の赤丸で示すネジをドライバーで緩めたり締めたりすることで調整してください．
+白に近づけたら LED が点灯し，黒に近づけたら LED が消灯するようにしてください．
 
 ![画像1](https://github.com/user-attachments/assets/d51199a5-abf5-4069-9bba-ed7fc89a2c45)
