@@ -3,7 +3,7 @@
 
 ## プログラミングツール
 
-https://ceres.epi.it.matsue-ct.ac.jp/smt/
+* https://ceres.epi.it.matsue-ct.ac.jp/smt/
 
 
 ## レクチャー動画付きのサンプル
