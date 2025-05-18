@@ -1,6 +1,11 @@
 # 「かにロボ 1」ブロック
 ![image](https://github.com/user-attachments/assets/267e6fbf-b823-4756-a36b-4fffc0aa1d4d)
 
+## プログラミングツール
+
+https://ceres.epi.it.matsue-ct.ac.jp/smt/
+
+
 ## レクチャー動画付きのサンプル
 
 * 練習 1-1: [[モーターを動かす(左右のモータを交互に動かす)|Sample_Motor]]
