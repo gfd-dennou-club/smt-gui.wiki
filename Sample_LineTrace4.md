@@ -10,9 +10,7 @@
 * 外側のセンサーが「白」⇒ 外側のモーターを止める・内側のモーターを前進 ⇒ ロボは外側へ向かう
   * 反時計回りの場合，右のセンサーが「白」⇒ 右のモーターを止める・左のモーターを前進 ⇒ ロボは右側 (=外側) へ向かう
 
-
-![image](https://github.com/user-attachments/assets/34508265-733f-45ce-916d-258348e95cad)
-
+![image](https://github.com/user-attachments/assets/e7674b16-2bd2-40f4-ab68-920a04429ea6)
 
 ## プログラムの骨格
 
