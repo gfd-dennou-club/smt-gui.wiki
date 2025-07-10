@@ -7,7 +7,8 @@
 
 ## レクチャー動画
 
-[![image](https://github.com/user-attachments/assets/4cf18cda-d77f-4f49-9067-61cdcacd3c2c)](https://www.youtube.com/watch?v=CZPXYb332XE)
+<!--[![image](https://github.com/user-attachments/assets/4cf18cda-d77f-4f49-9067-61cdcacd3c2c)](https://www.youtube.com/watch?v=CZPXYb332XE)-->
+[![image](https://github.com/user-attachments/assets/4cf18cda-d77f-4f49-9067-61cdcacd3c2c)](https://drive.google.com/file/d/1JkKNUmr4hqUthqLAPcaFOQBTbH6KgfBL/view?usp=drive_link)
 
 ## ライトセンサーの仕様
 ライトセンサーによって、取得できる値が異なります
