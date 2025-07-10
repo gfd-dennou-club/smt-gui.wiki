@@ -18,4 +18,5 @@
 
 ## レクチャー動画
 
-[![image](https://github.com/user-attachments/assets/2fc095a6-ef24-462a-b95a-3e374b42dfba)](https://www.youtube.com/watch?v=p28_xulQ7Xw)
+<!--[![image](https://github.com/user-attachments/assets/2fc095a6-ef24-462a-b95a-3e374b42dfba)](https://www.youtube.com/watch?v=p28_xulQ7Xw)-->
+[![image](https://github.com/user-attachments/assets/2fc095a6-ef24-462a-b95a-3e374b42dfba)](https://drive.google.com/file/d/1j3NI_SSPpHSL7IJguH8FFhXqXvBVfn7G/view?usp=drive_link)
