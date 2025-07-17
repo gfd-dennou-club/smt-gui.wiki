@@ -14,10 +14,9 @@
 ![image](https://github.com/user-attachments/assets/93722aa9-c1ee-467d-8514-f41b555382cf)
 -->
 ## 青いライトセンサー（Grove社の赤外線反射センサー）の場合
-![image](https://github.com/user-attachments/assets/50f5b8c9-4950-4bf3-a750-e376887414c2)
+![image](https://github.com/user-attachments/assets/8f03e56c-c6dc-4c1e-b58a-4d1e3a6d248f)
 
 
 ## レクチャー動画
-
 <!--[![image](https://github.com/user-attachments/assets/2fc095a6-ef24-462a-b95a-3e374b42dfba)](https://www.youtube.com/watch?v=p28_xulQ7Xw)-->
 [![image](https://github.com/user-attachments/assets/2fc095a6-ef24-462a-b95a-3e374b42dfba)](https://drive.google.com/file/d/1j3NI_SSPpHSL7IJguH8FFhXqXvBVfn7G/view?usp=drive_link)
