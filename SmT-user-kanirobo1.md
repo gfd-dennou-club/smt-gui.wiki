@@ -5,6 +5,8 @@
 
 * https://ceres.epi.it.matsue-ct.ac.jp/smt/
 
+## 講習会配布資料
+* [KANIROBOプログラミングガイド2025_20250718_matsue.pdf](https://github.com/user-attachments/files/21310823/KANIROBO.2025_20250718_matsue.pdf)
 
 ## レクチャー動画付きのサンプル
 
