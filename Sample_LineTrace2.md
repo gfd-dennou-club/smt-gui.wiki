@@ -8,7 +8,7 @@
 
 ![image](https://github.com/user-attachments/assets/ce0d8f33-36c6-439b-9928-592174733c71)
 
-### 青いライトセンサー（Grove社赤外線反射センサー）の場合
+### サンプルプログラム
 ![image](https://github.com/user-attachments/assets/f39adeb7-8c16-4ee6-913c-a57f1955eb3c)
 
 ## 動作例
