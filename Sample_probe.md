@@ -8,8 +8,12 @@
 
 ## プログラムの骨格
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/10ae875c-c7a2-4540-b127-bdd09c31ffa3" />
+
 ### 注意事項
 ![image](https://github.com/user-attachments/assets/21fcabdf-0174-4383-81bd-d591baf610ef)
+
+### サンプルプログラム
+![image](https://github.com/user-attachments/assets/585f0a22-d22c-4eca-8124-0b8f056c8b57)
 
 ## 動作例
 
