@@ -13,7 +13,7 @@
 ![image](https://github.com/user-attachments/assets/21fcabdf-0174-4383-81bd-d591baf610ef)
 
 ### サンプルプログラム
-![image](https://github.com/user-attachments/assets/585f0a22-d22c-4eca-8124-0b8f056c8b57)
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/7325ee08-3881-4013-b116-ede1cae61909" />
 
 ## 動作例
 
