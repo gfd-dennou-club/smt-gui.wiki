@@ -16,10 +16,12 @@
 
 以下は右回転の例です．左回転の場合は前進・後退するモーターを左右逆にしてください．
 
-![image](https://github.com/user-attachments/assets/23962909-5710-4ef9-8fab-8ff00059d5ed)
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/6cbf5586-2147-4d41-aa86-447a82d89d95" />
 
-![image](https://github.com/user-attachments/assets/95564ec1-6218-4dc3-82b3-9d4f53bb67b3)
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/3ee50a32-b29f-4b05-90e1-bbd952e920d0" />
 
+### サンプルプログラム
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/f0a1fa37-8db5-4790-842d-efd23df55c0f" />
 
 ## 動画
 
