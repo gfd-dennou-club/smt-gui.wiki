@@ -8,7 +8,8 @@
 
 ## プログラムの骨格
 
-![image](https://github.com/user-attachments/assets/1b3013f5-c5b0-42c1-bb18-ca94d0d7e4b1)
+<img width="1198" height="1125" alt="image" src="https://github.com/user-attachments/assets/48f47ba6-4a36-4903-94d9-deed687e691a" />
+
 
 ## 動画
 
