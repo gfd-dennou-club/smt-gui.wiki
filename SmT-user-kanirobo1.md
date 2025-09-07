@@ -14,6 +14,7 @@
 * 練習 1-2: [[モーターを動かす(その場で回転)|Sample_Motor2]]
 * 練習 2: [[サーボモータを動かす|Sample_Servo]]
 * 練習 3: [[ライトセンサの値の確認|Sample_LightSensor]]
+* 練習 3': [[ライトセンサの調整方法|Sample_LightSensor2]]
 * 実践: [[ライントレース (片道)|Sample_LineTrace1]]
 
 ## サンプルブロック
