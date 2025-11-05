@@ -2,14 +2,11 @@
 
 ## 図の用意
 
-40x40の正方形に絵を描く。SVG 形式で保存した後に，base64 形式に変換する必要がある．
-
-Linux で既存のファイルから作成する場合は以下のように作成することができる．
+40x40の正方形に絵を描く。SVG 形式で保存した後に，base64 形式に変換する必要がある．Linux で既存PNG G ファイルから作成する場合は以下のように作成することができる．
 
 ```shell
-$ convert sample-small.png  \( +clone -alpha opaque -fill white -colorize 100% \) +swap -geometry +0+0 -compose Over -composite -alpha off sample-small.bmp
-sugiyama@izumo:~/SmT4/smt-gui/src/lib/libraries/extensions/sample$ potrace --svg sample-small.bmp
-sugiyama@izumo:~/SmT4/smt-gui/src/lib/libraries/extensions/sample$ base64  sample-small.svg
+$ inkscape -z kani3-small.png -o kani3.svg
+$ base64  sample-small.svg
 ```
 
 ## 拡張機能の追加
