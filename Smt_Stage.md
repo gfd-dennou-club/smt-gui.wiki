@@ -6,18 +6,11 @@
 + smt-gui/src/lib/default-project/project-data.js
 
 ## 右カラムの縮小 
-+ components/gui/gui.jsx (以下の方法だと，上部のステージの拡大・縮小のアイコンは効かなくなる)
-```
-@@ -160,8 +160,9 @@ const GUIComponent = props => {
-     }
++ smt-gui/src/reducers/stage-size.js (初期値は reducers 以下にあるようだ)
 
-     return (<MediaQuery minWidth={layout.fullSizeMinWidth}>{isFullSize => {
--        const stageSize = resolveStageSize(stageSizeMode, isFullSize);
--
-+        //const stageSize = resolveStageSize(stageSizeMode, isFullSize);
-+       const stageSize = STAGE_SIZE_MODES.small
-+
-         return isPlayerOnly ? (
-             <StageWrapper
-                 isFullScreen={isFullScreen}
+```
+const initialState = {
+//    stageSize: STAGE_DISPLAY_SIZES.large
+    stageSize: STAGE_DISPLAY_SIZES.small
+};
 ```
