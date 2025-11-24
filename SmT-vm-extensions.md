@@ -5,8 +5,9 @@
 40x40の正方形に絵を描く。SVG 形式で保存した後に，base64 形式に変換する必要がある．Linux で既存PNG G ファイルから作成する場合は以下のように作成することができる．
 
 ```shell
-$ inkscape -z kani3-small.png -o kani3.svg
-$ base64  sample-small.svg
+$ convert -geometry 40x40 images.png tmp.png
+$ inkscape -z tmp.png -o tmp.svg
+$ base64  tmp.svg | tr -d '\n'
 ```
 
 ## 拡張機能の追加
