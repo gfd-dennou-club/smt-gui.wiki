@@ -77,3 +77,4 @@ mruby/c コードからブロックを作成する．
 + [[使わない拡張機能の削除|Smt_Delete_UnusedBlocks]]
 + [[デフォルトのステージ|Smt_Stage]]
 + [[補完機能|Smt_snippets]]
++ [[エディタの文字サイズ|Smt_ruby_font]]
