@@ -76,3 +76,4 @@ mruby/c コードからブロックを作成する．
 + [[メニューの調整|Smt_Menu]]
 + [[使わない拡張機能の削除|Smt_Delete_UnusedBlocks]]
 + [[デフォルトのステージ|Smt_Stage]]
++ [[補完機能|Smt_snippets]]
