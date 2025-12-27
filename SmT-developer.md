@@ -78,3 +78,4 @@ mruby/c コードからブロックを作成する．
 + [[デフォルトのステージ|Smt_Stage]]
 + [[補完機能|Smt_snippets]]
 + [[エディタの文字サイズ|Smt_ruby_font]]
++ [[汎用ブロックでのサンプル|Smt_Microcom_sample]]
