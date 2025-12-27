@@ -38,6 +38,36 @@ loop do
   sleep(0.01)
 end
 ```
+## PWM
+
+<img width="471" height="514" alt="image" src="https://github.com/user-attachments/assets/b604da3b-283b-4e29-9402-d35988e7a009" />
+
+```ruby
+pwm13 = PWM.new( 13, timer:0, frequency:1000 )
+pwm12 = PWM.new( 12, timer:0, frequency:1000 )
+pwm14 = PWM.new( 14, timer:0, frequency:1000 )
+pwm15 = PWM.new( 15, timer:1, frequency:1000 )
+pwm15.frequency( 440 )
+pwm15.duty( 50 )
+sleep(1)
+pwm15.duty( 0 )
+pwm13.duty( 100 )
+pwm12.duty( 50 )
+pwm14.duty( 10 )
+```
+
+## ADC
+
+<img width="446" height="257" alt="image" src="https://github.com/user-attachments/assets/3aa0e75d-afaa-4cd3-9e34-edaa665112ef" />
+
+```ruby
+adc39 = ADC.new( 39 )
+loop do
+  puts( adc39.read )
+  sleep(1)
+end
+```
+
 
 ## LCD (AQM0802A)
 <img width="678" height="667" alt="image" src="https://github.com/user-attachments/assets/2c8e6b5c-a748-4f93-9e93-a94fd293b3cc" />
