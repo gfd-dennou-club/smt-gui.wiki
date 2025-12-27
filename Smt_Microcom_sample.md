@@ -50,3 +50,32 @@ loop do
 end
 
 ```
+
+## GPS
+
+<img width="532" height="772" alt="image" src="https://github.com/user-attachments/assets/73bdd346-13b2-44ea-9d60-c1b5293a3885" />
+
+```ruby
+puts( "*********************" )
+puts( " UART check (GPS)    " )
+puts( "*********************" )
+gpio5 = GPIO.new( 5, GPIO::OUT )
+gpio5.write( 0 )
+uart2 = UART.new( 2, baudrate:9600 )
+sleep(1)
+uart2.puts( "$PMTK314,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0*29" )
+puts( "------ Loop Start -----" )
+loop do
+  sleep(3)
+  $items = uart2.gets().split(",")
+  $num = $items.size
+  if $num == 13
+    puts( $items )
+  else
+    puts( "XXXXX" )
+  end
+  uart2.clear_tx_buffer()
+  sleep(7)
+end
+
+```
