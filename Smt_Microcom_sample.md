@@ -1,3 +1,44 @@
+## LED 点灯 (GPIO)
+
+<img width="417" height="418" alt="image" src="https://github.com/user-attachments/assets/62bf7f7f-2942-48f7-95b2-2c5685d0261b" />
+
+```ruby
+gpio13 = GPIO.new( 13, GPIO::OUT )
+gpio12 = GPIO.new( 12, GPIO::OUT )
+loop do
+  gpio13.write( 1 )
+  gpio12.write( 0 )
+  sleep(1)
+  gpio13.write( 0 )
+  gpio12.write( 1 )
+  sleep(1)
+end
+```
+
+## LED 点灯 + スイッチ (GPIO)
+
+<img width="446" height="709" alt="image" src="https://github.com/user-attachments/assets/3422a3c5-c56a-4eff-9f01-06b78de40b5a" />
+
+```ruby
+gpio13 = GPIO.new( 13, GPIO::OUT )
+gpio12 = GPIO.new( 12, GPIO::OUT )
+gpio34 = GPIO.new( 34, GPIO::IN )
+loop do
+  if gpio34.read == 0
+    gpio13.write( 1 )
+    gpio12.write( 0 )
+    sleep(1)
+    gpio13.write( 0 )
+    gpio12.write( 1 )
+    sleep(1)
+  else
+    gpio13.write( 0 )
+    gpio12.write( 0 )
+  end
+  sleep(0.01)
+end
+```
+
 ## LCD (AQM0802A)
 <img width="678" height="667" alt="image" src="https://github.com/user-attachments/assets/2c8e6b5c-a748-4f93-9e93-a94fd293b3cc" />
 
