@@ -1,0 +1,52 @@
+## LCD (AQM0802A)
+<img width="678" height="667" alt="image" src="https://github.com/user-attachments/assets/2c8e6b5c-a748-4f93-9e93-a94fd293b3cc" />
+
+```ruby
+i2c = I2C.new( scl_pin:22, sda_pin:21 )
+i2c.write( 0x3E, 0x00, 0x38 )
+i2c.write( 0x3E, 0x00, 0x39 )
+i2c.write( 0x3E, 0x00, 0x14 )
+i2c.write( 0x3E, 0x00, 0x70 )
+i2c.write( 0x3E, 0x00, 0x56 )
+i2c.write( 0x3E, 0x00, 0x6C )
+sleep(0.1)
+i2c.write( 0x3E, 0x00, 0x38 )
+i2c.write( 0x3E, 0x00, 0x0C )
+i2c.write( 0x3E, 0x00, 0x01 )
+sleep(0.1)
+i2c.write( 0x3E, 0x40, "H".ord )
+i2c.write( 0x3E, 0x40, "E".ord )
+i2c.write( 0x3E, 0x40, "L".ord )
+i2c.write( 0x3E, 0x40, "L".ord )
+i2c.write( 0x3E, 0x40, "O".ord )
+```
+
+## RTC (RC-8035SA)
+
+<img width="876" height="887" alt="image" src="https://github.com/user-attachments/assets/cef15c5b-d4a3-447c-8c0c-753f69c38185" />
+
+```ruby
+i2c = I2C.new( scl_pin:22, sda_pin:21 )
+i2c.write( 0x32, 0xE0, 0x38 )
+i2c.write( 0x32, 0xF0, 0x39 )
+i2c.write( 0x32, 0x00, 0x40 ) #秒
+i2c.write( 0x32, 0x01, 0x50 ) #分
+i2c.write( 0x32, 0x20, 0x01 ) #時
+i2c.write( 0x32, 0x30, 0x06 ) #曜日
+i2c.write( 0x32, 0x40, 0x27 ) #日
+i2c.write( 0x32, 0x50, 0x12 ) #月
+i2c.write( 0x32, 0x60, 0x25 ) #年
+i2c.write( 0x32, 0xF0, 0x00 )
+sleep(0.1)
+loop do
+  $var = i2c.read( 0x32, 8 ).bytes
+  puts( $var[7].to_s(16) + "年" )
+  puts( $var[6].to_s(16) + "月" )
+  puts( $var[5].to_s(16) + "日" )
+  puts( $var[3].to_s(16) + "時" )
+  puts( $var[2].to_s(16) + "分" )
+  puts( $var[1].to_s(16) + "秒" )
+  sleep(10)
+end
+
+```
