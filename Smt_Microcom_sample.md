@@ -150,3 +150,54 @@ loop do
 end
 
 ```
+
+## SD カード
+```ruby
+spi = SPI.new(miso_pin:19, mosi_pin:23, clk_pin:18)
+sdspi = SDSPI.new(spi, cs_pin:2, mount_point: '/sd')
+
+puts "-----puts-----"
+f1 = File.open("/sd/herohero.txt", "w")
+f1.puts("Hello mruby/c!")
+f1.close
+
+f2 = File.open("/sd/herohero.txt", "a")
+f2.puts("Hi, mruby/c!\n")
+f2.close
+
+f2 = File.open("/sd/herohero.txt", "a")
+f2.puts("Kon-nichiwa, mruby/c!")
+f2.close
+
+puts "-----read-----"
+f4 = File.open("/sd/herohero.txt", "r")
+puts f4.read
+f4.close
+
+puts "-----gets-----"
+f5 = File.open("/sd/herohero.txt", "r")
+while (text = f5.gets)
+  puts text
+end
+f5.close
+
+puts "-------------"
+# rename bar.txt to piyo.txt
+File.rename("/sd/herohero.txt", "/sd/hogehero.txt")
+
+puts Dir.childrenFiles("/sd")
+puts ""
+puts Dir.childrenDirs("/sd")
+puts ""
+puts Dir.children("/sd")
+puts ""
+
+puts "-------------"
+File.delete("/sd/herohero.txt")
+File.delete("/sd/hogehero.txt")
+puts Dir.childrenFiles("/sd")
+puts ""
+
+# Clear up.
+sdspi.umount
+```
