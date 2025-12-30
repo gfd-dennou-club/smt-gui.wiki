@@ -120,7 +120,7 @@ dps310 = DPS310.new( i2c )
 i2c = という命令と一緒に変換をする場合は，i2c がローカル変数というように自動的に判断されるため，
 上記のように i2c.xxx や ...( i2c ) が converter.registerOnSend("self", "i2c", 0, (params) の記述に係わらず変換できる．
 
-以下，Microsoft copilot の指摘を転記する．
+以下，Microsoft copilot は以下のように言っている．裏付けは取っていないが，言っていることは正しそうに思う．
 
 ```
 いい気づきです！結論から言うと、
