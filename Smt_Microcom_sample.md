@@ -110,16 +110,16 @@ i2c.write( 0x32, 0x60, 0x25 ) #年
 i2c.write( 0x32, 0xF0, 0x00 )
 sleep(0.1)
 loop do
-  $var = i2c.read( 0x32, 8 ).bytes
-  puts( $var[7].to_s(16) + "年" )
-  puts( $var[6].to_s(16) + "月" )
-  puts( $var[5].to_s(16) + "日" )
-  puts( $var[3].to_s(16) + "時" )
-  puts( $var[2].to_s(16) + "分" )
-  puts( $var[1].to_s(16) + "秒" )
+  $var = i2c.read( 0x32, 7, 0x00 ).bytes
+  puts( $var[6].to_s(16) + "年" )
+  puts( $var[5].to_s(16) + "月" )
+  puts( $var[4].to_s(16) + "日" )
+  puts( $var[3].to_s(16) + "曜日" )
+  puts( $var[2].to_s(16) + "時" )
+  puts( $var[1].to_s(16) + "分" )
+  puts( $var[0].to_s(16) + "秒" )
   sleep(10)
 end
-
 ```
 
 ## GPS
