@@ -152,31 +152,32 @@ const SmT_Network_Converter = {
                 receiver, "peripherals_wifi_connected", "value_boolean"
             );
             return block;
-            });
+       });
+    },
 --------------------------------------------------------------------------------*/
 
     onSend: function (receiver, name, args, rubyBlockArgs, rubyBlock, node) {
 
 	// lvar (ローカル変数) である前提
-	const receiverName = receiver.fields.VALUE.value;
+        const receiverName = receiver.fields.VALUE.value;
         if (!receiverName) return null;
 
         const match = receiverName.match(/^wlan$/);
-	if (!match) return null;
+        if (!match) return null;
 	
-	switch (name) {
+        switch (name) {
 	    
             // wlan.connect
             case "connect": {
                 if (args.length != 2) return null; 
-		if (!this._isStringOrBlock(args[0])) return null;
-		if (!this._isStringOrBlock(args[1])) return null;
+                if (!this._isStringOrBlock(args[0])) return null;
+                if (!this._isStringOrBlock(args[1])) return null;
 		
                 const block = this._changeBlock(
-		    receiver, "peripherals_wifi_connect", "statement"
+                      receiver, "peripherals_wifi_connect", "statement"
                 );
-		this._addTextInput(block, "SSID", args[0], "test");
-		this._addTextInput(block, "PASS", args[1], "test");
+                this._addTextInput(block, "SSID", args[0], "test");
+                this._addTextInput(block, "PASS", args[1], "test");
                 return block;
                 break;
             }
@@ -185,11 +186,11 @@ const SmT_Network_Converter = {
             case "connected?": {
                 if (args.length != 0) return null; 
 
-		const block = this._changeBlock(
-		    receiver, "peripherals_wifi_connected", "value_boolean"
+                const block = this._changeBlock(
+                     receiver, "peripherals_wifi_connected", "value_boolean"
                 );
-		return block;
-		break;
+                return block;
+                break;
 	    }
 	}
 	return null;
