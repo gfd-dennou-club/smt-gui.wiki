@@ -8,7 +8,7 @@ HTTP.get( "https://hogehoge.org")
 
 そのため，self.::HTTP と ::HTTP.get の 2 つを登録する必要がある．クラス (大文字) の場合には先頭に :: を付ける必要がある．
 
-```
+```JavaScript
 /**
  * Microcom converter
  */
@@ -41,13 +41,13 @@ export default SmT_Network_Converter;
 
 クラス名を付けない以下のような場合も，self.puts というメソッド呼び出し (AST の send ノード) と解釈される．
 
-```
+```ruby
 puts( "hogehoge" )
 ```
 
 そのため，self.puts を登録する必要がある．
 
-```
+```JavaScript
 /**
  * converter for Utils
  */
@@ -89,7 +89,7 @@ end
 
 そのため，onSend: という汎用フックの中で switch 文を書くのが良い．
 
-```
+```JavaScript
 /**
  * Microcom converter
  */
