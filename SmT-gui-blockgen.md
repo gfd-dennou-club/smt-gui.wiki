@@ -1,12 +1,12 @@
 ## インスタンスを作らない場合 (1)
 
-以下のようにインスタンスを作らない場合には，HTTP 自体が self.::HTTP というメソッド呼び出し (AST の send ノード) と解釈される．
+以下のようにインスタンスを作らないで利用するクラスについては，クラス名 HTTP が self.::HTTP というメソッド呼び出し (AST の send ノード) と解釈される．
 
 ```ruby
 HTTP.get( "https://hogehoge.org")
 ```
 
-そのため，self.::HTTP と ::HTTP.get の 2 つを登録する必要がある．クラス (大文字) の場合には先頭に :: を付ける必要がある．
+そのため，self.::HTTP と ::HTTP.get の 2 つを登録する必要がある．クラス (というか大文字で始まる文字列) は先頭に :: を付ける必要がある．
 
 ```JavaScript
 /**
@@ -39,7 +39,7 @@ export default SmT_Network_Converter;
 
 ## インスタンスを作らない場合 (2)
 
-クラス名を付けない以下のような場合も，self.puts というメソッド呼び出し (AST の send ノード) と解釈される．
+クラス名を付けない以下のような場合，puts メソッドは self.puts というメソッド呼び出し (AST の send ノード) と解釈される．
 
 ```ruby
 puts( "hogehoge" )
