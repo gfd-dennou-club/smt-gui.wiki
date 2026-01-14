@@ -71,6 +71,8 @@ export default SmT_Utils_Converter;
 
 ## メソッドの登録
 
+<img width="224" height="53" alt="image" src="https://github.com/user-attachments/assets/bc9e6eda-42ad-4b97-99c3-15d369f65a30" />
+
 .ord のようなメソッドを登録する場合は以下のように書く．
 この場合は，.ord の前につく変数の型を指定する必要がある．
 以下の例では，文字列・ブロック・変数を取ることができるようにしている．
