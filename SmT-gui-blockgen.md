@@ -88,11 +88,12 @@ const SmT_Utils_Converter = {
 
             const block = converter._createBlock('microcom_tools', 'value');
             converter._addTextInput(block, 'STR', receiver, 'A');
-	    converter.addField(block, "TOOL", 'ord');
+            converter.addField(block, "TOOL", 'ord');
             return block;
         });
     },
 };
+```
 
 ## インスタンスを作る場合
 
