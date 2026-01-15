@@ -158,8 +158,8 @@ pwm5 = PWM.new( 5 )
 そのため，onSend: で書く必要がある．
 
 上記のように代入文で作成したレポーターは，reciever の中身を見ると以下のようになっていて，opcode が rubyExpression ではなく
-argument_reporter_string_number になっている．このように opcode が argument_reporter_string_number になっていることが
-registerOnSend で発火しない理由と思われるが，なぜこれが除外されているかについては良くわからない．
+argument_reporter_string_number (rubyArgyment) になっている．このように opcode が argument_reporter_string_number になっていることが
+registerOnSend で発火しない理由と思われるが，なぜ rubyArgyment が除外されているかについては良くわからない．
 
 <img width="881" height="250" alt="image" src="https://github.com/user-attachments/assets/30a98201-fcd8-46fc-9dda-888cf6e5a3b5" />
 
