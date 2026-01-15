@@ -146,35 +146,7 @@ console.log( receiver ) のログを見ると，2 行目は Primitive になっ�
 ```
 
 
-# プログラムの構造
-
-## プログラムの骨格
-
-```JavaScript
-// pwm5.duty(30) が見つかると実行される
-onSend: function (receiver, name, args, rubyBlockArgs, rubyBlock, node) {
-
-    // 1. receiver（pwm5ブロック）のフィールドにある "VALUE"（変数名）を確認
-    const receiverName = receiver.fields.VALUE.value; // "pwm5" が取れる
-
-    // 2. name（メソッド名）を確認
-    if (name === "duty") { // "duty" なのでマッチ！
-
-        // 3. args[0]（引数）を確認
-        // args[0].value で 30 が取れる
-
-        // 4. receiver（pwm5ブロック）を、microcom_pwm_duty ブロックに変身させる！
-        const block = this._changeBlock(receiver, "microcom_pwm_duty", "statement");
-
-        // 5. 変身したブロックの隙間に、ピン番号や数値を埋め込む
-        this._addNumberInput(block, "PIN", "math_integer", pin, 10);
-        this._addNumberInput(block, "DUTY","math_number", args[0], 10);
-
-        return block;
-    }
-}
-```
-
+# プログラムの例
 
 
 ## インスタンスを作らない場合 (1)
