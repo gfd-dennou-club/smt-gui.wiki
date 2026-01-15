@@ -282,13 +282,9 @@ if wlan.connected?
 end
 ```
 
-この場合は，wlan は self.::WLAN というメソッド呼び出し (AST の send ノード) と解釈されるのではなく，
-ローカル変数 (AST の lvar ノード) と解釈される．これは RubyExpression ではなく，RubyArgument というカテゴリに分類される．
-
-
-この場合は，前述の「インスタンスを作らない場合」で用いた registerOnSend メソッドでは発火しない．
-
-そのため，onSend: という汎用フックの中で switch 文を書くのが良い．
+1 節で述べたように，上記のように代入文で作成したレポーターは，reciever の中身を見ると opcode が rubyExpression ではなく
+argument_reporter_string_number になっている．そのため，onSend: という汎用フックの中で switch 文を書くことになる．
+rubyExpression ではないので，当然のことながら，ブロックの作り直しには changeRubyExpressionBlock ではなく changeBlock を使う．
 
 ```JavaScript
 /**
@@ -359,25 +355,25 @@ const SmT_Network_Converter = {
 
     onSend: function (receiver, name, args, rubyBlockArgs, rubyBlock, node) {
 
-        const receiverName = receiver.fields.VALUE.value; // RubyArgument が前提
+        const receiverName = receiver.fields.VALUE.value; // RubyArgument (argument_reporter_string_number) か否か
         if (!receiverName) return null;
 
-        const match = receiverName.match(/^wlan$/);
+        const match = receiverName.match(/^wlan$/);  //レシーバー名の正当性チェク
         if (!match) return null;
-	
+
         switch (name) {
 	    
             // wlan.connect
             case "connect": {
-                if (args.length != 2) return null; 
-                if (!this._isStringOrBlock(args[0])) return null;
-                if (!this._isStringOrBlock(args[1])) return null;
+                if (args.length != 2) return null;                  //引数のチェック
+                if (!this._isStringOrBlock(args[0])) return null;   //引数の型のチェック
+                if (!this._isStringOrBlock(args[1])) return null;  //引数の型のチェック
 		
                 const block = this._changeBlock(
-                      receiver, "peripherals_wifi_connect", "statement"
+                      receiver, "peripherals_wifi_connect", "statement"    //ブロックの作成
                 );
-                this._addTextInput(block, "SSID", args[0], "test");
-                this._addTextInput(block, "PASS", args[1], "test");
+                this._addTextInput(block, "SSID", args[0], "test"); //ブロックの穴に埋める値を指定
+                this._addTextInput(block, "PASS", args[1], "test"); //ブロックの穴に埋める値を指定
                 return block;
                 break;
             }
@@ -398,6 +394,67 @@ const SmT_Network_Converter = {
 };
 
 export default SmT_Network_Converter;
+```
+
+## 参考：onSend: で RubyExpression と RubyArgument (argument_reporter_string_number) の両方を扱う場合
+
+SmT では行わないことにしたが，onSend: の中で場合分けすることもできる
+
+```JavaScript
+
+    onSend: function (receiver, name, args, rubyBlockArgs, rubyBlock, node) {
+        const receiverName = (() => {
+            if (this._isRubyExpression(receiver)) {
+                return this._getRubyExpression(receiver);
+            } else if (this._isRubyArgument(receiver)) {
+                return receiver.fields.VALUE.value;
+            } else {
+                return null;
+            }
+        })();
+
+        if (!receiverName) return null;
+
+        switch (name) {
+            // gpio.write i2c.write
+            case "write": {
+                const match = receiverName.match(/^(.+?)(\d*)$/);
+
+                if (match[1] == "gpio" && args.length == 1) {
+                    // gpio.write
+                    const pin = Number(match[2]);
+
+                    if (!this._isNumber(args[0])) return null;
+                    if (args[0].value !== 0 && args[0].value !== 1) return null;
+
+                    const block = (() => {
+                        if (this._isRubyExpression(receiver)) {
+                            return this._changeRubyExpressionBlock(
+                                receiver,
+                                "microcom_gpio_write",
+                                "statement"
+                            );
+                        } else {
+                            return this._changeBlock(
+                                receiver,
+                                "microcom_gpio_write",
+                                "statement"
+                            );
+                        }
+                    })();
+
+                    this._addNumberInput(
+                        block,
+                        "VALUE",
+                        "math_integer",
+                        args[0],
+                        0
+                    );
+                    this._addNumberInput(block, "PIN", "math_integer", pin, 10);
+
+                    return block;
+
+          ///---------以下略 -----------------
 ```
 
 
