@@ -1,6 +1,8 @@
+注：まだ覚書段階で間違いを含んでいる可能性が高いです．ご注意ください．
+
 ## インスタンスを作らない場合 (1)
 
-以下のようにインスタンスを作らないで利用するクラスについては，クラス名 HTTP が self.::HTTP というメソッド呼び出し (AST の send ノード) と解釈される．
+以下のようにインスタンスを作らないで利用するクラスについては，クラス名 HTTP が self.::HTTP というメソッド呼び出し (AST の send ノード) と解釈される．RubyExpression というカテゴリに分類される．
 
 ```ruby
 HTTP.get( "https://hogehoge.org")
@@ -39,7 +41,8 @@ export default SmT_Network_Converter;
 
 ## インスタンスを作らない場合 (2)
 
-クラス名を付けない以下のような場合，puts メソッドは self.puts というメソッド呼び出し (AST の send ノード) と解釈される．
+クラス名を付けない以下のような場合，puts メソッドは self.puts というメソッド呼び出し (AST の send ノード) と解釈される．RubyExpression というカテゴリに分類される．
+
 
 ```ruby
 puts( "hogehoge" )
@@ -78,6 +81,8 @@ export default SmT_Utils_Converter;
 この場合は，.ord の前につく変数の型を指定する必要がある．
 以下の例では，文字列・ブロック・変数を取ることができるようにしている．
 
+これも RubyExpression というカテゴリに分類される．
+
 
 ```JavaScript
 /**
@@ -111,7 +116,8 @@ end
 ```
 
 この場合は，wlan は self.::WLAN というメソッド呼び出し (AST の send ノード) と解釈されるのではなく，
-ローカル変数 (AST の lvar ノード) と解釈される．
+ローカル変数 (AST の lvar ノード) と解釈される．これは RubyExpression ではなく，RubyArgument というカテゴリに分類される．
+
 
 この場合は，前述の「インスタンスを作らない場合」で用いた registerOnSend メソッドでは発火しない．
 
@@ -186,8 +192,7 @@ const SmT_Network_Converter = {
 
     onSend: function (receiver, name, args, rubyBlockArgs, rubyBlock, node) {
 
-	// lvar (ローカル変数) である前提
-        const receiverName = receiver.fields.VALUE.value;
+        const receiverName = receiver.fields.VALUE.value; // RubyArgument が前提
         if (!receiverName) return null;
 
         const match = receiverName.match(/^wlan$/);
