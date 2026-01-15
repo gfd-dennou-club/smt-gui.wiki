@@ -157,7 +157,7 @@ pwm5 = PWM.new( 5 )
 のようにインスタンスを作る (代入文を実行) して作成したレポーター (pwm5) は registerOnSend では発火しない．
 そのため，onSend: で書く必要がある．
 
-上記のように代入文で作成したレポーターは，reciever の中身を見ると以下のようになっていて，opcode が rubyExpression ではなく
+上記のように代入文で作成したレポーターは，reciever の中身を見ると以下のようになっていて，opcode が ruby_expression (rubyExpression) ではなく
 argument_reporter_string_number (rubyArgyment) になっている．このように opcode が argument_reporter_string_number になっていることが
 registerOnSend で発火しない理由と思われるが，なぜ rubyArgyment が除外されているかについては良くわからない．
 
@@ -282,8 +282,8 @@ if wlan.connected?
 end
 ```
 
-1 節で述べたように，上記のように代入文で作成したレポーターは，reciever の中身を見ると opcode が rubyExpression ではなく
-argument_reporter_string_number になっている．そのため，onSend: という汎用フックの中で switch 文を書くことになる．
+1 節で述べたように，上記のように代入文で作成したレポーターは，reciever の中身を見ると opcode が ruby_expression (rubyExpression) ではなく
+argument_reporter_string_number (rubyArgument) になっている．そのため，onSend: という汎用フックの中で switch 文を書くことになる．
 rubyExpression ではないので，当然のことながら，ブロックの作り直しには changeRubyExpressionBlock ではなく changeBlock を使う．
 
 ```JavaScript
