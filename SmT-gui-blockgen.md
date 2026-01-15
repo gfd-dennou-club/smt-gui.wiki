@@ -54,6 +54,16 @@ hoge.ord のようなブロックは，hoge というレシーバーはそのま
 誕生 (Creation) | そもそも主語（self）がない、あるいは新しい独立したブロックを作る | createBlock
 
 
+## レシーバーの中身
+
+レシーバーの中身が何かによって，推奨される変換メソッドが異なる．最終的には console.log( receiver ); を実行して receiver の中身を確認するとよい．
+
+パターン | Rubyの例 | レシーバーの正体（中身） | 名前取得の手段 | 推奨される変換メソッド
+-- | -- | -- | -- | --
+A. 変数 | pwm5.duty | 変数ブロック(Blocklyが管理する正式なブロック) | receiver.fields.VALUE.value | changeBlock
+B. 式/定数 | HTTP.get | RubyExpressionBlock(とりあえず作った「生の文字」ブロック) | _getRubyExpression(receiver) | changeRubyExpressionBlock
+C. 無し(self) | puts "..." | なし (null) | (判定不要) | createBlock
+
 
 ## インスタンスを作る場合は，...
 
@@ -62,6 +72,79 @@ hoge.ord のようなブロックは，hoge というレシーバーはそのま
 + Rubyコードを解析し、右辺はとりあえず createRubyExpressionBlock で「生のRubyブロック」にしておく．
 + registerOnSend や registerOnVasgn が呼ばれ，その「生のRubyブロック」の中身が解析される
 + changeRubyExpressionBlock や changeBlock を使って生コードブロック RubyExpressionBlock をカラフルな「画面表示のブロック」に作り替える
+
+## 大文字と小文字問題
+
+大文字 (HTTP) と小文字 (http) に対して同様に rubyExpressionBlock で作成しても，レシーバーの中身が異なることに注意が必要である．
+また，大文字 (HTTP) のブロックを作る場合には，プログラム中では ::HTTP というように，前にコロン 2 つ付けて書くことになる．
+
+### 具体例
+
+以下のようなコードを書く
+
+```JavaScript
+        // HTTP
+        converter.registerOnSend("self", "::HTTP", 0, (params) => {
+            const { node } = params;
+
+            return converter.createRubyExpressionBlock("::HTTP", node);
+        });
+
+        // HTTP
+        converter.registerOnSend("self", "http", 0, (params) => {
+            const { node } = params;
+
+            return converter.createRubyExpressionBlock("::HTTP", node);
+        });
+
+        converter.registerOnSend("http", "get", 1, (params) => {
+            const { receiver, args } = params;
+            console.log( receiver );
+            if (!converter._isStringOrBlock(args[0])) return null;
+
+            const block = converter.changeRubyExpressionBlock(receiver, "peripherals_http_get", "value");
+            converter._addTextInput(block, "URL", args[0], "test");
+            return block;
+        });
+
+        converter.registerOnSend("::HTTP", "get", 1, (params) => {
+            const { receiver, args } = params;
+            console.log( receiver );
+            if (!converter._isStringOrBlock(args[0])) return null;
+
+            const block = converter.changeRubyExpressionBlock(receiver, "peripherals_http_get", "value");
+            converter._addTextInput(block, "URL", args[0], "test");
+            return block;
+        });
+```
+
+これに対して，
+
+```ruby
+http.get('url')
+HTTP.get('url')
+```
+
+の変換を実行すると，1 行目は変換できるが，2 行目は変換できない．
+これは，::HTTP に対して作成したブロックは RubyExpressionBlock として解釈されていないためである．
+console.log( receiver ) のログを見ると，2 行目は Primitive になっていることが分かる． 
+
+<img width="830" height="422" alt="image" src="https://github.com/user-attachments/assets/38526fa9-e306-4a36-aacb-59f510792aba" />
+
+対処としては，HTTP.get('url') をブロックに変換するためには，以下のように createBlock を使わないといけない．
+
+```JavaScript
+        // HTTP.get
+        converter.registerOnSend("::HTTP", "get", 1, (params) => {
+            const { args } = params;
+            if (!converter._isStringOrBlock(args[0])) return null;
+
+          const block = converter.createBlock("peripherals_http_get", "value");
+          converter._addTextInput(block, "URL", args[0], "test");
+          return block;
+      });
+```
+
 
 # プログラムの構造
 
