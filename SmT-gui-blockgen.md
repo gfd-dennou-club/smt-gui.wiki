@@ -131,7 +131,7 @@ console.log( receiver ) のログを見ると，2 行目は Primitive になっ�
 
 <img width="830" height="422" alt="image" src="https://github.com/user-attachments/assets/38526fa9-e306-4a36-aacb-59f510792aba" />
 
-対処としては，HTTP.get('url') をブロックに変換するためには，以下のように createBlock を使わないといけない．
+対処としては，HTTP.get('url') をブロックに変換するためには，以下のように createBlock を使うしかない．
 
 ```JavaScript
         // HTTP.get
@@ -144,6 +144,18 @@ console.log( receiver ) のログを見ると，2 行目は Primitive になっ�
           return block;
       });
 ```
+
+## registerOnSend と onSend: の使い分け
+
+onSend: は汎用的で，基本的には何でもマッチさせることができる．一方で，registerOnSend はチェックが厳しく発火しないことがある．
+具体的には，
+
+```ruby
+pwm5 = PWM.new( 5 )
+``` 
+
+のようにインスタンスを作る (代入文を実行) して作成したレポーター (pwm5) は registerOnSend では発火しない．
+そのため，onSend: で書く必要がある．
 
 
 # プログラムの例
