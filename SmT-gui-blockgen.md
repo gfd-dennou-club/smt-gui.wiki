@@ -83,28 +83,28 @@ C. 無し(self) | puts "..." | なし (null) | (判定不要) | createBlock
 以下のようなコードを書く
 
 ```JavaScript
+        // http
+        converter.registerOnSend("self", "http", 0, (params) => {
+            const { node } = params;
+
+            return converter.createRubyExpressionBlock("::HTTP", node); //http, HTTP のどちらも createRubyExpressionBlock で仮のブロックを作成
+        });
+
+        converter.registerOnSend("http", "get", 1, (params) => {        //第3引数の 1 は，http.get('...') のカッコ内の引数の数を意味する．
+            const { receiver, args } = params;
+            console.log( receiver );                                    //ログ表示
+            if (!converter._isStringOrBlock(args[0])) return null;      //引数の型の確認
+
+            const block = converter.changeRubyExpressionBlock(receiver, "peripherals_http_get", "value"); // http.get は changeRubyExpressionBlock で変換可能
+            converter._addTextInput(block, "URL", args[0], "test");     //ブロックの引数に与える文字列の指定
+            return block;
+        });
+
         // HTTP
         converter.registerOnSend("self", "::HTTP", 0, (params) => {
             const { node } = params;
 
-            return converter.createRubyExpressionBlock("::HTTP", node);
-        });
-
-        // HTTP
-        converter.registerOnSend("self", "http", 0, (params) => {
-            const { node } = params;
-
-            return converter.createRubyExpressionBlock("::HTTP", node);
-        });
-
-        converter.registerOnSend("http", "get", 1, (params) => {
-            const { receiver, args } = params;
-            console.log( receiver );
-            if (!converter._isStringOrBlock(args[0])) return null;
-
-            const block = converter.changeRubyExpressionBlock(receiver, "peripherals_http_get", "value");
-            converter._addTextInput(block, "URL", args[0], "test");
-            return block;
+            return converter.createRubyExpressionBlock("::HTTP", node); //http, HTTP のどちらも createRubyExpressionBlock で仮のブロックを作成
         });
 
         converter.registerOnSend("::HTTP", "get", 1, (params) => {
@@ -112,7 +112,7 @@ C. 無し(self) | puts "..." | なし (null) | (判定不要) | createBlock
             console.log( receiver );
             if (!converter._isStringOrBlock(args[0])) return null;
 
-            const block = converter.changeRubyExpressionBlock(receiver, "peripherals_http_get", "value");
+            const block = converter.changeRubyExpressionBlock(receiver, "peripherals_http_get", "value"); // http.get は changeRubyExpressionBlock で変換不可！！
             converter._addTextInput(block, "URL", args[0], "test");
             return block;
         });
