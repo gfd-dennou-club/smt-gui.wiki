@@ -1,6 +1,6 @@
 注：まだ覚書段階で間違いを含んでいる可能性が高いです．ご注意ください．
 
-# 1. 定義など
+# 1. 言葉の説明など
 
 ## コード中で使われる変数
 
@@ -164,7 +164,27 @@ registerOnSend で発火しない理由と思われるが，なぜ rubyArgyment 
 <img width="881" height="250" alt="image" src="https://github.com/user-attachments/assets/30a98201-fcd8-46fc-9dda-888cf6e5a3b5" />
 
 
-## rubyExpression と rubyArgument の判定
+## rubyExpression と rubyArgument 
+
+**RubyExpressionは「コードの文字列そのもの」**であり，
+**RubyArgumentは「コンバーターが扱いやすく加工したオブジェクト」**である．
+
+特徴 | RubyExpression | RubyArgument
+-- | -- | --
+形式 | String (文字列) | Object (Primitive, ArrayNode等)
+例 | "10 + 20" | 値が 30 であることを知っているオブジェクト
+得意なこと | 正規表現でのパターンマッチ | 型の判定 (isNumber等) や要素の抽出
+主なメソッド | match(), === | .value, .children, .get()
+
++  RubyExpression (式の文字列)
+  + RubyExpressionは，その名の通り，Rubyの「式（Expression）」を単なる**テキスト（String）**として扱う状態
+  + 正体: "::HTTP", "pwm5", "100 + 20" といった，Rubyのソースコードの断片
+  + 用途: 文字列比較や正規表現でチェックする際に使用
+
++ RubyArgument (引数オブジェクト)
+  + RubyArgumentは、Rubyのコードを解析した結果，**「コンバーターが操作できる形になったもの」**である．単純な文字列ではなく，型情報や値，あるいは子要素を持った構造体（クラスのインスタンス）
+  + 正体: 数値、文字列、配列、あるいは別のブロックの「元」となるオブジェクト
+  + 用途: 主に**「値の取り出し」や「ブロックへの埋め込み」**に使用
 
 rubyExpression か rubyArgument かを判断するには，以下のような場合分けをする必要がある．
 この例では，レシーバーからレシーバーの名前を取り出す操作をしている．
@@ -175,6 +195,8 @@ rubyExpression か rubyArgument かを判断するには，以下のような場
             } else if (this._isRubyArgument(receiver)) {
                 return receiver.fields.VALUE.value;
 ```
+
+
 
 # 2. プログラムの例
 
