@@ -164,6 +164,17 @@ registerOnSend で発火しない理由と思われるが，なぜ rubyArgyment 
 <img width="881" height="250" alt="image" src="https://github.com/user-attachments/assets/30a98201-fcd8-46fc-9dda-888cf6e5a3b5" />
 
 
+## rubyExpression と rubyArgument の判定
+
+rubyExpression か rubyArgument かを判断するには，以下のような場合分けをする必要がある．
+この例では，レシーバーからレシーバーの名前を取り出す操作をしている．
+
+```JavaScript
+            if (this._isRubyExpression(receiver)) {
+                return this._getRubyExpression(receiver);
+            } else if (this._isRubyArgument(receiver)) {
+                return receiver.fields.VALUE.value;
+```
 
 # 2. プログラムの例
 
