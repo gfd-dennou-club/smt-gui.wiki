@@ -6,6 +6,12 @@
 $ git checkout -b smt-r2.x.x
 ```
 
+## リポジトリの移動
+
+```
+$ git checkout main
+```
+
 ## アップストリームの設定
 ```
 $ git remote add upstream https://github.com/smalruby/smalruby3-gui
