@@ -201,3 +201,30 @@ puts ""
 # Clear up.
 sdspi.umount
 ```
+
+## 気圧計
+
+<img width="467" height="701" alt="image" src="https://github.com/user-attachments/assets/a5ee4619-9bf0-4871-aacb-4dfafc0a5894" />
+
+
+```ruby
+i2c = I2C.new( scl_pin:22, sda_pin:21 )
+aqm0802a = AQM0802A.new(i2c)
+dps310 = DPS310.new(i2c)
+$my_variable = 0
+loop do
+  dps310.read
+  if dps310.pressure > $my_variable
+    $my_variable = dps310.pressure
+  end
+  aqm0802a.cursor(line: 1)
+  aqm0802a.print("        ")
+  aqm0802a.cursor(line: 1)
+  aqm0802a.print(dps310.pressure)
+  aqm0802a.cursor(line: 2)
+  aqm0802a.print("        ")
+  aqm0802a.cursor(line: 2)
+  aqm0802a.print($my_variable)
+  sleep(1)
+end
+```
