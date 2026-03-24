@@ -4,7 +4,7 @@
 + smt-gui/src/containers/controls.jsx
 
 
-
+```
 Changes not staged for commit:
   (use "git add <file>..." to update what will be committed)
   (use "git restore <file>..." to discard changes in working directory)
@@ -55,3 +55,4 @@ Untracked files:
         packages/scratch-vm/src/extensions/smt_peripherals/
         packages/scratch-vm/src/extensions/smt_rboard/
         packages/scratch-vm/src/extensions/smt_unifiedapi/
+```
